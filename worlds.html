@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+<meta name="theme-color" content="#1A1412" />
+<title>Lamp — worlds</title>
+<style>:root{--void:#1a1412;--floor:#2b221e;--edge:#75645a;--near:#fce7c5;--far:#edb577;--lamp:#fff6e9;--text:#f3e8d9;--muted:#a79789}*{box-sizing:border-box}html,body{background:var(--void);height:100%;color:var(--text);overscroll-behavior:none;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;font-variant-numeric:tabular-nums;margin:0;font:16px/1.3 -apple-system,BlinkMacSystemFont,SF Pro Text,system-ui,sans-serif;overflow:hidden}#scene{touch-action:none;width:100%;height:100%;display:block;position:fixed;inset:0}#safe-probe{visibility:hidden;pointer-events:none;width:0;height:0;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);position:fixed;top:0;left:0}#hud{left:0;right:0;top:calc(env(safe-area-inset-top) + 6px);pointer-events:none;flex-direction:column;align-items:center;display:flex;position:fixed}#pct{height:62px;font-size:56px;font-weight:500;line-height:62px}#rule{text-align:center;margin-top:2px;padding:0 16px;font-size:15px}#label{color:var(--muted);margin-top:4px;font-size:13px}#bar{padding:8px 16px max(12px, env(safe-area-inset-bottom));flex-direction:column;gap:8px;display:flex;position:fixed;bottom:0;left:0;right:0}.row{align-items:center;gap:8px;height:44px;display:flex}button{min-width:44px;min-height:44px;color:var(--text);border:1px solid var(--edge);font:inherit;touch-action:manipulation;background:0 0;border-radius:10px;padding:0 12px;font-size:15px}button.on{background:var(--far);border-color:var(--far);color:var(--void)}.tab{flex:1;padding:0 6px}#slname{width:58px;color:var(--muted);font-size:13px}#slider{min-width:0;height:44px;accent-color:var(--far);touch-action:pan-y;flex:1;margin:0}#straight{padding:0 8px;font-size:13px}</style>
+  <script type="module" crossorigin src="./assets/worlds-Cc4onhKo.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+  <link rel="modulepreload" crossorigin href="./assets/scene-DDVp2A6s.js">
+  <link rel="modulepreload" crossorigin href="./assets/sound-DW-ID_Kn.js">
+  <link rel="modulepreload" crossorigin href="./assets/reveal-Cmn3osHD.js">
+<style>#lab-back{position:fixed;z-index:10;top:calc(env(safe-area-inset-top) + 6px);left:calc(env(safe-area-inset-left) + 8px);padding:8px 10px;font:13px -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;color:#A79789;opacity:.7;text-decoration:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}#lab-back:active,#lab-back:focus-visible{opacity:1;color:#F3E8D9;outline:none}</style></head>
+<body><a id="lab-back" href="./lab.html" aria-label="Back to the Lab">‹ Lab</a>
+<canvas id="scene"></canvas>
+<div id="hud"><div id="pct"></div><div id="rule"></div><div id="label"></div></div>
+<div id="bar">
+  <div class="row">
+    <button class="tab" id="tab-elevator" type="button">Elevator</button>
+    <button class="tab" id="tab-hole" type="button">Black hole</button>
+    <button id="prev" type="button" aria-label="Previous room">&#9664;</button>
+    <button id="next" type="button" aria-label="Next room">&#9654;</button>
+  </div>
+  <div class="row">
+    <span id="slname">Gravity</span>
+    <input id="slider" type="range" min="0" max="1000" step="1" />
+    <button id="reset" type="button" aria-label="Reset strength">&#8634;</button>
+    <button id="straight" type="button">Straight light</button>
+  </div>
+</div>
+<div id="safe-probe"></div>
+</body>
+</html>
