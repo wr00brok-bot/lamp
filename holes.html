@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+<meta name="theme-color" content="#1A1412" />
+<title>Lamp — black hole sample</title>
+<style>:root{--void:#1a1412;--floor:#2b221e;--edge:#75645a;--near:#fce7c5;--far:#edb577;--lamp:#fff6e9;--text:#f3e8d9;--muted:#a79789}*{box-sizing:border-box}html,body{background:var(--void);height:100%;color:var(--text);overscroll-behavior:none;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;font-variant-numeric:tabular-nums;margin:0;font:16px/1.3 -apple-system,BlinkMacSystemFont,SF Pro Text,system-ui,sans-serif;overflow:hidden}#scene{touch-action:none;width:100%;height:100%;display:block;position:fixed;inset:0}#safe-probe{visibility:hidden;pointer-events:none;width:0;height:0;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);position:fixed;top:0;left:0}#lab-back{z-index:10;top:calc(env(safe-area-inset-top) + 6px);left:calc(env(safe-area-inset-left) + 8px);color:var(--muted);opacity:.7;touch-action:manipulation;padding:8px 10px;font-size:13px;text-decoration:none;position:fixed}#lab-back:active,#lab-back:focus-visible{opacity:1;color:var(--text);outline:none}#hud{left:0;right:0;top:calc(env(safe-area-inset-top) + 14px);pointer-events:none;flex-direction:column;align-items:center;display:flex;position:fixed}#label{color:var(--text);font-size:15px}#hint{color:var(--muted);min-height:17px;margin-top:4px;font-size:13px}button{min-width:44px;min-height:44px;color:var(--text);border:1px solid var(--edge);font:inherit;touch-action:manipulation;background:0 0;border-radius:10px;padding:0 14px;font-size:15px}button:disabled{opacity:.4}button:active:not(:disabled){background:var(--floor)}#menu{z-index:10;top:calc(env(safe-area-inset-top) + 2px);right:calc(env(safe-area-inset-right) + 4px);color:var(--muted);opacity:.7;border:0;font-size:13px;position:fixed}#bar{padding:8px 16px max(14px, env(safe-area-inset-bottom));justify-content:center;gap:8px;display:flex;position:fixed;bottom:0;left:0;right:0}#bar button{color:var(--muted);font-size:13px}#start{z-index:20;background:var(--void);padding:env(safe-area-inset-top) 24px env(safe-area-inset-bottom);flex-direction:column;justify-content:center;align-items:center;gap:14px;display:flex;position:fixed;inset:0}#start h1{margin:0;font-size:22px;font-weight:500}#start p{color:var(--muted);text-align:center;margin:0;font-size:14px}.choice{text-align:center;flex-direction:column;justify-content:center;align-items:center;gap:4px;width:min(100%,340px);min-height:72px;padding:10px 14px;display:flex}.choice .t{font-size:16px}.choice .s{color:var(--muted);font-size:13px}#note{min-height:18px;color:var(--far);font-size:13px}#sound{color:var(--muted);border:0;font-size:13px}[hidden]{display:none!important}</style>
+  <script type="module" crossorigin src="./assets/holes-Cec74BeO.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+  <link rel="modulepreload" crossorigin href="./assets/scene-DDVp2A6s.js">
+  <link rel="modulepreload" crossorigin href="./assets/sound-DW-ID_Kn.js">
+  <link rel="modulepreload" crossorigin href="./assets/reveal-Cmn3osHD.js">
+</head>
+<body>
+<a id="lab-back" href="./lab.html?dev" aria-label="Back to the Lab">&#8249; Lab</a>
+<canvas id="scene"></canvas>
+<div id="hud"><div id="label"></div><div id="hint"></div></div>
+<button id="menu" type="button" hidden>Sets</button>
+<div id="bar" hidden>
+  <button id="answer" type="button" hidden>Show answer</button>
+  <button id="skip" type="button" hidden>Skip</button>
+</div>
+<div id="start">
+  <h1>Black hole</h1>
+  <p>Two ways a black hole could enter Climb.<br />Play both.</p>
+  <button class="choice" id="pick-A" type="button"><span class="t">A &middot; Hole in the wall (one lamp)</span><span class="s"></span></button>
+  <button class="choice" id="pick-B" type="button"><span class="t">B &middot; Two lamps and a hole</span><span class="s"></span></button>
+  <div id="note"></div>
+  <button id="sound" type="button">Sound on</button>
+</div>
+<div id="safe-probe"></div>
+</body>
+</html>

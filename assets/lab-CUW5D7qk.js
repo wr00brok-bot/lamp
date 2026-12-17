@@ -1,0 +1,1 @@
+import"./modulepreload-polyfill-P2Xu9kJm.js";new URLSearchParams(location.search).has(`dev`)||document.querySelectorAll(`.dev`).forEach(e=>e.remove()),`serviceWorker`in navigator&&window.addEventListener(`load`,()=>{navigator.serviceWorker.register(`./sw.js`,{scope:`./`}).catch(()=>{})});
