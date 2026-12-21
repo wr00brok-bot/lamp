@@ -1,0 +1,1 @@
+var e=1e3;function t(e){return Number.isFinite(e)&&e>=1e3}export{t as n,e as t};
