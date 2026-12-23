@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1A1412">
+<meta name="robots" content="noindex">
+<title>Noctur 0.4.7 · Part two again</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #1A1412; }
+  body { display: flex; align-items: center; justify-content: center; color: #E8D9C0; font: 17px/1.5 -apple-system, system-ui, sans-serif; text-align: center;
+    padding: env(safe-area-inset-top) 24px env(safe-area-inset-bottom); box-sizing: border-box; -webkit-user-select: none; user-select: none; }
+  .name { font-size: 13px; letter-spacing: 0.32em; opacity: 0.55; margin: 0 0 28px; }
+  #msg { margin: 0 0 40px; }
+  a { display: inline-block; color: inherit; text-decoration: none; padding: 14px 30px; border: 1px solid rgba(232, 217, 192, 0.38); border-radius: 999px; letter-spacing: 0.04em; }
+  a:active { background: rgba(232, 217, 192, 0.08); }
+</style>
+</head>
+<body>
+<main>
+  <p class="name">NOCTUR 0.4.7</p>
+  <p id="msg">Part two starts again.</p>
+  <a id="go" href="lamp-0.4.7-part-two.html">Begin part two</a>
+</main>
+<script>
+(function () {
+  // Noctur 0.4.7, a test build: forget part two's progress (part two's key only; the whole game's progress stays),
+  // then wait for a tap to open part two from its first touch. Nothing else is touched.
+  var keys = ['noctur.0.4.7.part-two'];
+  var cleared = true;
+  try {
+    for (var i = 0; i < keys.length; i++) window.localStorage.removeItem(keys[i]);
+    for (var j = 0; j < keys.length; j++) if (window.localStorage.getItem(keys[j]) !== null) cleared = false;
+  } catch (e) {
+    cleared = false;
+  }
+  if (!cleared) {
+    document.getElementById('msg').textContent = 'Your progress could not be cleared here.';
+    document.getElementById('go').textContent = 'Open the game';
+  }
+  document.getElementById('go').addEventListener('click', function (ev) {
+    ev.preventDefault();
+    window.location.replace('lamp-0.4.7-part-two.html'); // Back does not return here
+  });
+})();
+</script>
+</body>
+</html>
